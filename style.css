@@ -1,0 +1,31 @@
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: #1b1b1b;
+  color: #e0e0e0;
+  text-align: center;
+  margin: 0;
+  padding: 50px;
+}
+
+.ping {
+ font-size: 48px;
+ color: #999;
+ letter-spacing: 3px;
+}
+.pink {
+  font-size: 18px;
+  color: #999;
+  text-transform: uppercase;
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+img { 
+border: 5px solid #2e2e2e;
+width: 500px;
+height: 500px;
+}
+
+button {
+ width: 50%;
+ height: 30%;
